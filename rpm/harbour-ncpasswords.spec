@@ -1,6 +1,6 @@
 Name:       harbour-ncpasswords
 Summary:    Nextcloud Passwords client for Sailfish OS
-Version:    1.0.2
+Version:    1.0.3
 Release:    1
 License:    MIT
 URL:        https://github.com/protongit/harbour-ncpasswords
@@ -77,6 +77,9 @@ desktop-file-install --delete-original       \
 %{_datadir}/icons/hicolor/*/apps/%{name}.png
 
 %changelog
+* Sat Nov 28 2026 protongit <protongit@users.noreply.github.com> - 1.0.3-1
+- New Sailfish-style circular app icon
+
 * Tue Nov 10 2026 protongit <protongit@users.noreply.github.com> - 1.0.2-1
 - Build for armv7hl too, using %{_libdir} for the bundled libsodium
 

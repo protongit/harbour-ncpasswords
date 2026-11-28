@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3 - 2026-11-28
+
+- New Sailfish-style circular app icon with a flat cloud and keyhole glyph
+
 ## 1.0.2 - 2026-11-10
 
 - Add an armv7hl build for 32-bit Sailfish OS devices
